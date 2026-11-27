@@ -28,6 +28,8 @@ namespace ApiDatalife.AccesoDatos
                 new SqlParameter("@i_CEDCIU", SqlDbType.VarChar) { Value = empleado.identificacion.ToUpper() },
                 new SqlParameter("@i_APELLI", SqlDbType.VarChar) { Value = empleado.apellidos.ToUpper() },
                 new SqlParameter("@i_NOMBRE", SqlDbType.VarChar) { Value = empleado.nombres.ToUpper() },
+                
+                new SqlParameter("@i_TIPIDENT", SqlDbType.VarChar) { Value = empleado.tipoIdentificacion.ToUpper() },
                 new SqlParameter("@i_FECNAC", SqlDbType.DateTime) { Value = empleado.fechaNacimiento },
                 new SqlParameter("@i_SEXTRA", SqlDbType.VarChar) { Value = empleado.idGenero.ToUpper() },
                 new SqlParameter("@i_ESTCIV", SqlDbType.VarChar) { Value = empleado.estadoCivil.ToUpper() },
@@ -112,18 +114,18 @@ namespace ApiDatalife.AccesoDatos
                 #endregion Nivel de Jerarquia
 
 
-                #region Ubicación usuario
+                #region Usuario Registro
 
                 new SqlParameter("@i_CODCIA", SqlDbType.VarChar) { Value = empleado.compania.ToUpper() },
                 new SqlParameter("@i_AS_USUARIO", SqlDbType.VarChar) { Value = username.ToUpper() }
 
-                #endregion Ubicación usuario
+                #endregion Usuario Registro
             };
 
                 var results = await context.Set<SpResult>()
                     .FromSqlRaw(
                         "EXEC spnp_ingresarTrabajadoresNuevosChevy " +
-                        "@i_CODTRANS, @i_NOMBRE, @i_APELLI, @i_FECNAC, @i_SEXTRA, @i_ESTCIV, @i_DIRTRA, @i_BARRIO, @i_NACTRA,@i_PRFTRA," +
+                        "@i_CODTRANS,@i_CEDCIU, @i_APELLI, @i_NOMBRE ,@i_TIPIDENT, @i_FECNAC, @i_SEXTRA, @i_ESTCIV, @i_DIRTRA, @i_BARRIO, @i_NACTRA,@i_PRFTRA," +
                         "@i_NUMSOC, @i_TLFTRA, @i_FECING, @i_TIPTRA, @i_TIPCTT, @i_CGOREF, @i_TLFREF, @i_TIPSAN,@i_CODCGO,@i_CODREG,@i_CODOFC," +
                         "@i_CODDEP,@i_CODARE,@i_CODSAR,@i_CODCEN,@i_CODSCE,@i_CODCON,@i_CODTUR,@i_SUEBAS,@i_NOMCIU,@i_CODPAR,@i_NUMCTT,@i_FECCTT," +
                         "@i_PACMPE,@i_COFOPA,@i_COBATR,@i_TIPCTA,@i_NUMCTA,@i_MAILTRA,@i_MAILJEF,@i_NOMPAR,@i_PARENT,@i_DIRPAR,@i_TLFPAR,@i_NOMREF," +
