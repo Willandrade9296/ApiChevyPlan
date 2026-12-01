@@ -36,7 +36,7 @@ namespace ApiDatalife.AccesoDatos
                
                 new SqlParameter("@i_DIRTRA", SqlDbType.VarChar) { Value = empleado.direccion.ToUpper() },
                 new SqlParameter("@i_BARRIO", SqlDbType.VarChar) { Value = empleado.sectorDireccion.ToUpper()},
-                new SqlParameter("@i_NACTRA", SqlDbType.VarChar) { Value = empleado.pais .ToUpper()},
+                new SqlParameter("@i_NACTRA", SqlDbType.VarChar) { Value = empleado.nacionalidad .ToUpper()},
                 new SqlParameter("@i_PRFTRA", SqlDbType.VarChar) { Value = empleado.profesion.ToUpper() },
                 new SqlParameter("@i_NUMSOC", SqlDbType.VarChar) { Value = empleado.celular.ToUpper() },
                 new SqlParameter("@i_TLFTRA", SqlDbType.VarChar) { Value = empleado.telefono.ToUpper() }, 

@@ -9,13 +9,14 @@ namespace ApiDatalife.Models
 
         public String codigoTransaccion { get; set; }
 
-        public String cedulaTrabajador { get; set; }
-
         [JsonProperty("nombres")]
         public String nombres { get; set; }    //NOMBRE
 
         [JsonProperty("apellidos")]
         public String apellidos { get; set; }  //APELLI
+
+        [JsonProperty("tipoIdentificacion")]
+        public String tipoIdentificacion { get; set; }  // tipo de intentificación para C es cédula y P es pasaporte
 
         [JsonProperty("identificacion")]
         public String identificacion { get; set; }    //CEDCIU
@@ -36,29 +37,32 @@ namespace ApiDatalife.Models
         [JsonProperty("oficina")]
         public String oficina { get; set; }    //CODOFC
 
-        [JsonProperty("pais")]
-        public String pais { get; set; }    //NACTRA como el pais
+        [JsonProperty("nacionalidad")]
+        public String nacionalidad { get; set; }    //NACTRA 
 
-        [JsonProperty("mailPersonal")]
-        public String mailPersonal { get; set; }    //MAILJEF  como mail personal
+        [JsonProperty("tipoSangre")]
+        public String TipoSangre { get; set; } //TIPSAN
 
         [JsonProperty("celular")]
         public String celular { get; set; }  // NUMSOC es numero de celular
 
+        [JsonProperty("telefono")]
+        public String telefono { get; set; } //TLFTRA
+
         [JsonProperty("mailCorporativo")]
         public String mailCorporativo { get; set; }  // MAILTRA es el email corporativo
+
+        [JsonProperty("mailPersonal")]
+        public String mailPersonal { get; set; }    //MAILJEF  como mail personal
 
         [JsonProperty("fechaIngreso")]
         public DateTime fechaIngreso { get; set; }  //FECING
 
-        [JsonProperty("tipoIdentificacion")]
-        public String tipoIdentificacion { get; set; }  // tipo de intentificación para C es cédula y P es pasaporte
-
         [JsonProperty("idGenero")]
         public String idGenero { get; set; }  //SEXTRA
 
-        [JsonProperty("idPaisOrigen")]
-        public String idPaisOrigen { get; set; }  //FQNFIR como Pais de Origen
+        [JsonProperty("estadoCivil")]
+        public String estadoCivil { get; set; } // ESTCIV
 
         [JsonProperty("centro")]
         public String centro { get; set; }  //CODCEN  como centro
@@ -71,6 +75,10 @@ namespace ApiDatalife.Models
 
         [JsonProperty("subare")]
         public String subarea { get; set; }  //CODSAR  como SubArea
+
+
+        [JsonProperty("profesion")]
+        public String profesion { get; set; }  //PRFTRA
 
         [JsonProperty("nivelEstudios")]
         public String nivelEstudios { get; set; }  //CODCON  como nivel estudios
@@ -85,27 +93,21 @@ namespace ApiDatalife.Models
         [JsonProperty("parroquia")]
         public String parroquia { get; set; }  //CODPAR  como codigo parroquia
 
-
-
-
         [JsonProperty("jefe")]
         public String jefe { get; set; }  //NOMREF  como Cedula del Jefe
 
         [JsonProperty("supervisor")]
         public String supervisor { get; set; }  // EMPREF cédula de supervidor
 
-        [JsonProperty("tipoCargo")]
+      /*  [JsonProperty("tipoCargo")]
         public String tipoCargo { get; set; }  // INSTRU
-
+      */
         [JsonProperty("tipoContrato")]
         public String tipoContrato { get; set; } //TIPCTT
 
 
         [JsonProperty("NroContrato")]
         public String NroContrato { get; set; } //NUMCTT
-
-        [JsonProperty("beneficioSeguro")]
-        public String beneficioSeguro { get; set; } //TIPAFI es para el seguro medico
 
         [JsonProperty("sueldo")]
         public Decimal sueldo { get; set; } //SUEBAS 
@@ -114,108 +116,54 @@ namespace ApiDatalife.Models
         [JsonProperty("formaPago")]
         public String formaPago { get; set; } //COFOPA es para forma de pago
 
+
+        [JsonProperty("direccion")]
         public String direccion  { get; set; } // DIRTRA
 
-        public String D14 { get; set; } // LUGPAG
-
-        public DateTime fechaNacimiento { get; set; } //FECNAC
-
-        public DateTime fechaContrato { get; set; } //FECCTT
-        public String tipoTrabajador { get; set; } // TIPTRA
-
-
-        public String porcentajeDiscapacidad { get; set; } // CGOREF
-
-        public String tipoDiscapacidad { get; set; } // TLFREF
-
+        [JsonProperty("sectorDireccion")]
         public String sectorDireccion { get; set; } // BARRIO
 
+        [JsonProperty("D14")]
+        public String D14 { get; set; } // LUGPAG
 
-        public String estadoCivil { get; set; } // ESTCIV
 
+        [JsonProperty("fechaNacimiento")]
+        public DateTime fechaNacimiento { get; set; } //FECNAC
 
+        [JsonProperty("fechaContrato")]
+        public DateTime fechaContrato { get; set; } //FECCTT
+
+        [JsonProperty("tipoTrabajador")]
+        public String tipoTrabajador { get; set; } // TIPTRA
+
+        [JsonProperty("tipoDiscapacidad")]
+        public String tipoDiscapacidad { get; set; } // TLFREF
+
+        [JsonProperty("porcentajeDiscapacidad")]
+        public String porcentajeDiscapacidad { get; set; } // CGOREF
+
+        [JsonProperty("tipoCuenta")]
         public String tipoCuenta { get; set; } // TIPCTA
 
 
+        [JsonProperty("codigoBanco")]
         public String codigoBanco { get; set; } // COBATR
 
-
+        [JsonProperty("numeroCuenta")]
         public String numeroCuenta { get; set; } // NUMCTA
 
+        [JsonProperty("nombreContactoEmergencia")]
         public String nombreContactoEmergencia { get; set; } //NOMPAR
 
-
+        [JsonProperty("parentescoContactoEmergencia")]
         public String parentescoContactoEmergencia { get; set; } //PARENT
 
+
+        [JsonProperty("direccionContactoEmergencia")]
         public String direccionContactoEmergencia { get; set; } //DIRPAR
 
-
+        [JsonProperty("telefonoContactoEmergencia")]
         public String telefonoContactoEmergencia { get; set; } //TLFPAR
-
-
-        public String telefono { get; set; } //TLFTRA
-
-        public String codigoCiudadResidencia { get; set; } //CIUPAR
-
-
-        public String TipoSangre { get; set; } //TIPSAN
-
-
-        public String numeroCasa { get; set; } //TIPSAN
-
-
-        public String tipoPosicion { get; set; }
-
-
-        public String profesion { get; set; }  //PRFTRA
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        // PARA REGISTRAR SALIDA DEL EMPLEADO
-
-        public DateTime fechaSalida { get; set; }
-
-        public String causaSalida { get; set; }
-
-        public String motivoSalida { get; set; }
-
-        public String empresa {  get; set; }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
     }
 }
