@@ -116,7 +116,7 @@ namespace ApiDatalife.Models
 
         public String direccion  { get; set; } // DIRTRA
 
-        public String D14 { get; set; } // PACMPE
+        public String D14 { get; set; } // LUGPAG
 
         public DateTime fechaNacimiento { get; set; } //FECNAC
 

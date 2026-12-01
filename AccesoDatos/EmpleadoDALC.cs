@@ -83,7 +83,7 @@ namespace ApiDatalife.AccesoDatos
 
                 #region Datos Forma de Pago
 
-                 new SqlParameter("@i_PACMPE", SqlDbType.VarChar) { Value = empleado.D14.ToUpper() },
+                 new SqlParameter("@i_LUGPAG", SqlDbType.VarChar) { Value = empleado.D14.ToUpper() },
                  new SqlParameter("@i_COFOPA", SqlDbType.VarChar) { Value = empleado.formaPago.ToUpper() },
                  new SqlParameter("@i_COBATR", SqlDbType.VarChar) { Value = empleado.codigoBanco.ToUpper() },
                  new SqlParameter("@i_TIPCTA", SqlDbType.VarChar) { Value = empleado.tipoCuenta.ToUpper() },
@@ -128,7 +128,7 @@ namespace ApiDatalife.AccesoDatos
                         "@i_CODTRANS,@i_CEDCIU, @i_APELLI, @i_NOMBRE ,@i_TIPIDENT, @i_FECNAC, @i_SEXTRA, @i_ESTCIV, @i_DIRTRA, @i_BARRIO, @i_NACTRA,@i_PRFTRA," +
                         "@i_NUMSOC, @i_TLFTRA, @i_FECING, @i_TIPTRA, @i_TIPCTT, @i_CGOREF, @i_TLFREF, @i_TIPSAN,@i_CODCGO,@i_CODREG,@i_CODOFC," +
                         "@i_CODDEP,@i_CODARE,@i_CODSAR,@i_CODCEN,@i_CODSCE,@i_CODCON,@i_CODTUR,@i_SUEBAS,@i_NOMCIU,@i_CODPAR,@i_NUMCTT,@i_FECCTT," +
-                        "@i_PACMPE,@i_COFOPA,@i_COBATR,@i_TIPCTA,@i_NUMCTA,@i_MAILTRA,@i_MAILJEF,@i_NOMPAR,@i_PARENT,@i_DIRPAR,@i_TLFPAR,@i_NOMREF," +
+                        "@i_LUGPAG,@i_COFOPA,@i_COBATR,@i_TIPCTA,@i_NUMCTA,@i_MAILTRA,@i_MAILJEF,@i_NOMPAR,@i_PARENT,@i_DIRPAR,@i_TLFPAR,@i_NOMREF," +
                         "@i_EMPREF,@i_CODCIA,@i_AS_USUARIO",
                         parametros
 
